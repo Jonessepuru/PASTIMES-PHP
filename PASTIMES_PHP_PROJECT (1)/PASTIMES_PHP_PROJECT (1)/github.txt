@@ -1,0 +1,13 @@
+Pastimes PHP web 
+Khumela Sendelani   
+st10436040
+
+Sepuru Jones
+St10439177
+
+
+git link
+https://github.com/Jonessepuru/PASTIMES-PHP.git
+gh repo clone Jonessepuru/PASTIMES-PHP  
+git@github.com:Jonessepuru/PASTIMES-PHP.git
+
